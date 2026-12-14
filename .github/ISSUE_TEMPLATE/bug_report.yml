@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a reproducible defect in DESIGNMIND or its installer.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include secrets, private project files, or personal/sensitive user data.
+  - type: input
+    id: version
+    attributes:
+      label: DESIGNMIND version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: host
+    attributes:
+      label: Agent host
+      options:
+        - Claude Code
+        - Codex
+        - Cursor
+        - Gemini CLI
+        - Other (describe below)
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Relevant environment details
+      description: Include OS, host version, installation path/mode, and safe excerpts only.

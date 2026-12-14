@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "project_context": {
+    "platform": "",
+    "domain": "",
+    "primary_user_task": ""
+  },
+  "directions": [
+    {
+      "id": "A",
+      "palette_family": "",
+      "typography_archetype": "",
+      "layout_archetype": "",
+      "navigation_archetype": "",
+      "component_density": "",
+      "shape_language": "",
+      "imagery_motion_strategy": "",
+      "rationale": ""
+    },
+    {
+      "id": "B",
+      "palette_family": "",
+      "typography_archetype": "",
+      "layout_archetype": "",
+      "navigation_archetype": "",
+      "component_density": "",
+      "shape_language": "",
+      "imagery_motion_strategy": "",
+      "rationale": ""
+    },
+    {
+      "id": "C",
+      "palette_family": "",
+      "typography_archetype": "",
+      "layout_archetype": "",
+      "navigation_archetype": "",
+      "component_density": "",
+      "shape_language": "",
+      "imagery_motion_strategy": "",
+      "rationale": ""
+    }
+  ]
+}

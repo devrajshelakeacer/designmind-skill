@@ -1,0 +1,35 @@
+name: Feature request
+description: Propose a workflow, host adapter, platform guide, or optional integration.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Describe the unmet user need, not only a proposed solution.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Extension area
+      options:
+        - Core design workflow
+        - Host adapter
+        - Platform guidance
+        - Optional tool integration
+        - Evaluation and quality
+        - Documentation
+        - Other
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility, fallback, and privacy considerations
+      description: What hosts or projects are affected? What happens when the feature is unavailable?
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true

@@ -1,0 +1,6 @@
+---
+description: Activate DESIGNMIND for substantial UI/UX or frontend phase transitions; preserve an existing approved direction for routine implementation.
+alwaysApply: false
+---
+
+For substantial interface design work, load the `designmind` Agent Skill. Check existing design records before starting. Do not restart exploration on routine feature work in an approved direction. Do not trigger for backend-only work or an isolated CSS fix. Do not overwrite production UI before user approval.

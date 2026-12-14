@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "note": "Evaluation fixtures define domain-sensitive design expectations; they are test inputs, not claims of performed user research or generated previews.",
+  "projects": [
+    {
+      "id": "saas-dashboard",
+      "product": "Subscription operations dashboard",
+      "platform": "website",
+      "primaryJourney": "Review account health, identify a blocked renewal, and resolve it",
+      "constraints": ["dense operational data", "keyboard access", "role-aware actions"],
+      "distinctnessAxes": ["information hierarchy", "navigation", "data interaction"]
+    },
+    {
+      "id": "ecommerce",
+      "product": "Independent home-goods store",
+      "platform": "website",
+      "primaryJourney": "Discover a product, compare details, and complete checkout",
+      "constraints": ["responsive product imagery", "clear price and shipping", "trust without fabricated reviews"],
+      "distinctnessAxes": ["discovery model", "editorial composition", "purchase interaction"]
+    },
+    {
+      "id": "education",
+      "product": "Adult-learning course platform",
+      "platform": "website",
+      "primaryJourney": "Find a lesson, resume learning, and understand progress",
+      "constraints": ["readability", "low-bandwidth resilience", "accessible progress communication"],
+      "distinctnessAxes": ["learning structure", "content density", "progress feedback"]
+    },
+    {
+      "id": "healthcare",
+      "product": "Clinic appointment and visit-preparation app",
+      "platform": "mobile",
+      "primaryJourney": "Prepare for an upcoming appointment and request an accessible accommodation",
+      "constraints": ["privacy", "clear clinical boundaries", "permission and error states"],
+      "distinctnessAxes": ["guidance model", "navigation", "trust and data presentation"]
+    },
+    {
+      "id": "android-productivity",
+      "product": "Android personal task organizer",
+      "platform": "android",
+      "primaryJourney": "Capture a task, schedule it, and recover it while offline",
+      "constraints": ["native navigation", "touch and keyboard access", "offline and lifecycle behavior"],
+      "distinctnessAxes": ["capture flow", "task organization", "native interaction"]
+    }
+  ]
+}
